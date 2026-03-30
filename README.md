@@ -70,7 +70,7 @@ Open **http://localhost:5173** in your browser. 🎉
 
 | Role | Email | Password |
 |------|-------|----------|
-| 🏛️ Councillor | councillor@wardconnect.in | councillor123 |
+| 🏛️ Councillor | Their Gmail | Their password |
 | 👤 Resident | Register a new account | Any password |
 
 The councillor account is **auto-seeded** when the server first connects to MongoDB.
